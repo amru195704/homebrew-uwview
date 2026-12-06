@@ -8,7 +8,7 @@
 
 [Homebrew](https://brew.sh) tap for [UwView](https://github.com/amru195704/UwView): open and search huge text/log files, with the `uvf` command.
 
-**Current version: 2.0.0** (v2.0 “Fixed Star”) — [release notes](https://github.com/amru195704/UwView/releases/tag/v2.0.0)
+**Current version: 2.0.1** (v2.0 “Fixed Star”) — [release notes](https://github.com/amru195704/UwView/releases/tag/v2.0.1)
 
 - Search many files at once: wildcards and `**` for subfolders, skipping files matched by `.gitignore` / `.ignore` (same rules as ripgrep)
 - Search compressed files as they decompress: `.gz` `.bz2` `.xz` `.lzma` `.zst` `.lz4` `.br`, mixed with plain text in one run
@@ -69,7 +69,7 @@ License: [UwDiff License](https://github.com/amru195704/UwDiff/blob/main/LICENSE
 
 [UwView](https://github.com/amru195704/UwView) の [Homebrew](https://brew.sh) tap です。巨大なテキスト／ログファイルを開いて探すアプリと、`uvf` コマンドが入ります。
 
-**現在の版: 2.0.0**（v2.0「Fixed Star」） — [リリースノート](https://github.com/amru195704/UwView/releases/tag/v2.0.0)
+**現在の版: 2.0.1**（v2.0「Fixed Star」） — [リリースノート](https://github.com/amru195704/UwView/releases/tag/v2.0.1)
 
 - 複数のファイルをまとめて探せます（ワイルドカード・サブフォルダーの `**`。`.gitignore`・`.ignore` に当たるファイルは ripgrep と同じ規則で外します）
 - 圧縮ファイルを展開しながら探せます（`.gz` `.bz2` `.xz` `.lzma` `.zst` `.lz4` `.br`。平文と混ぜて1回で）
