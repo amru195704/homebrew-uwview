@@ -1,9 +1,9 @@
 cask "uwview" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.1"
-  sha256 arm:   "f6af775d4077c674ae93c40c6c038a195a7711bd79fe249599a87ed0ffd417be",
-         intel: "135dacc6a4f7b2ff667e0d80d1be92dfe9e60d5223768021746f66d43ef20b72"
+  version "2.0.3"
+  sha256 arm:   "c0d70cabeaae3bfd7ace0636493cdb4ffa7e940bcb6bd01e24837869de32f161",
+         intel: "cf8cf9484f94951dbe13f9264ba0b7a0d7a852183e2452f3cdddc85b55c7467a"
 
   url "https://github.com/amru195704/UwView/releases/download/v#{version}/UwView-#{version}-mac-#{arch}.dmg"
   name "UwView"
