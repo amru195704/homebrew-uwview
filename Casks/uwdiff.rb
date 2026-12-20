@@ -1,13 +1,13 @@
 cask "uwdiff" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.4"
-  sha256 arm:   "cab15ab7c15099c608e7fb72d33248e3219efc88c3e4a6f4f06ebf62ee5ccd31",
-         intel: "34b847faff326dac9534043a48aed2a9ac2696b1a713ac6907655d01f6372008"
+  version "3.1.0"
+  sha256 arm:   "c8bde04d2679a2677720b6b082c799c782ceca675b9efa8e856b01fba99455be",
+         intel: "bdb15038f1ff3aceea132fd8223b3d45242eb4f967e1c7da86c8089a785f39ec"
 
   url "https://github.com/amru195704/UwDiff/releases/download/v#{version}/UwDiff-#{version}-mac-#{arch}.dmg"
   name "UwDiff"
-  desc "Compare two files or folders in any format or encoding, with the uvd command"
+  desc "Compare two text, CSV or TSV files, or two folders, in any encoding, with the uvd command"
   homepage "https://github.com/amru195704/UwDiff"
 
   livecheck do
