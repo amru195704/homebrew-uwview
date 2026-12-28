@@ -1,9 +1,9 @@
 cask "uwdiff" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.1.1"
-  sha256 arm:   "7da6317bf99acfda5a2ca14efa78eadabf977ef6ea199e10f646f8e1d90c16b3",
-         intel: "1d7bb5fcf46d289e12d5cafc886b9d58c07a89c38da721a39903a243bcac5d48"
+  version "3.1.2"
+  sha256 arm:   "119bd849a78fdd181c680f07c5cf2ae6908f5f467ef6ff98f69785d830ce3e1a",
+         intel: "df5535647e2cdb84331cdb328fde25bf0fd135144d81ce60d22c45207fe73379"
 
   url "https://github.com/amru195704/UwDiff/releases/download/v#{version}/UwDiff-#{version}-mac-#{arch}.dmg"
   name "UwDiff"
